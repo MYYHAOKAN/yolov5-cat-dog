@@ -1,0 +1,104 @@
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
+# COCO128-seg dataset https://www.kaggle.com/ultralytics/coco128 (first 128 images from COCO train2017) by Ultralytics
+# Example usage: python train.py --data coco128.yaml
+# parent
+# ├── yolov5
+# └── datasets
+#     └── coco128-seg  ← downloads here (7 MB)
+
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: ./datset5  # dataset root dir
+train: images/train  # train images (relative to 'path') 128 images
+val: images/val  # val images (relative to 'path') 128 images
+test:  # test images (optional)
+
+# Classes
+names:
+  0: Abyssinian
+  1: American Shorthair
+  2: Bengal
+  3: British Shorthair
+  4: Burmese
+  5: Devon Rex
+  6: Egyptian Mau
+  7: Maine Coon
+  8: Persian
+  9: Ragdoll
+  10: Russian Blue
+  11: Scottish Fold
+  12: Serval Cats
+  13: Siamese
+  14: Sphynx
+  15: chihuahua
+  16: spaniel
+  17: maltese
+  18: pekinese
+  19: blenheim_spaniel
+  20: papillon
+  21: toy
+  22: rhodesian_ridgeback
+  23: afghan_hound
+  24: basset
+  25: beagle
+  26: black_coonhound
+  27: english_foxhound
+  28: foxhound
+  29: borzoi
+  30: whippet
+  31: elkhound
+  32: elkound
+  33: bulterrier
+  34: norfolk_terrier
+  35: bull
+  36: coated_retriever
+  37: golden
+  38: labrador
+  39: clumber
+  40: kuvasz
+  41: groenendael
+  42: malinois
+  43: border_collie
+  44: appenzeller
+  45: boxer
+  46: mastiff
+  47: french_bull
+  48: husky
+  49: basenji
+  50: pug
+  51: pyrenees
+  52: samoyed
+  53: pomeranian
+  54: pembroke
+  55: maine_coon
+  56: shepherd
+  57: golden_retriever
+  58: shorthaired
+  59: portuguese
+  60: american_shorthair
+  61: corgi
+  62: great_dane
+  63: flat-coated_retriever
+  64: chihuahua
+  65: blue
+  66: bullterrier
+  67: exotic_shorthair
+  68: border_collie
+  69: american_anti-ear
+  70: collie
+  71: hunting_dog
+  72: beagle
+  73: cheese
+  74: lihua
+  75: toy_terrier
+  76: jack_russell_terrier
+  77: europe_maine_coon
+  78: Maltese_dog
+  79: havana
+  80: jiu
+  
+
+
+
+# Download script/URL (optional)
+#download: https://ultralytics.com/assets/coco128-seg.zip

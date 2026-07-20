@@ -1,0 +1,77 @@
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
+# COCO128-seg dataset https://www.kaggle.com/ultralytics/coco128 (first 128 images from COCO train2017) by Ultralytics
+# Example usage: python train.py --data coco128.yaml
+# parent
+# ├── yolov5
+# └── datasets
+#     └── coco128-seg  ← downloads here (7 MB)
+
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: ./datset3  # dataset root dir
+train: images/train  # train images (relative to 'path') 128 images
+val: images/val  # val images (relative to 'path') 128 images
+test:  # test images (optional)
+
+# Classes
+names:
+  0: Abyssinian                    # 阿比西尼亚猫
+  1: American Shorthair           # 美国短毛猫
+  2: Bengal                       # 孟加拉猫
+  3: British Shorthair            # 英国短毛猫
+  4: Burmese                      # 缅甸猫
+  5: Devon Rex                    # 德文卷毛猫
+  6: Egyptian Mau                 # 埃及猫
+  7: Maine Coon                   # 缅因猫
+  8: Persian                      # 波斯猫
+  9: Ragdoll                      # 布偶猫
+  10: Russian Blue                 # 俄罗斯蓝猫
+  11: Scottish Fold                # 苏格兰折耳猫
+  12: Serval Cats                  # 薮猫
+  13: Siamese                      # 暹罗猫
+  14: Sphynx                       # 斯芬克斯猫（无毛猫）
+  15: chihuahua                    # 吉娃娃
+  16: spaniel                      # 西班牙猎犬
+  17: maltese                      # 马尔济斯犬
+  18: pekinese                     # 北京犬（京巴）
+  19: blenheim_spaniel             # 布伦海姆西班牙猎犬
+  20: papillon                     # 蝴蝶犬
+  21: toy                          # 玩具犬（泛指小型宠物犬，如玩具贵宾犬）
+  22: rhodesian_ridgeback          # 罗得西亚背脊犬
+  23: afghan_hound                 # 阿富汗猎犬
+  24: basset                       # 巴吉度猎犬
+  25: beagle                       # 比格犬
+  26: black_coonhound              # 黑色浣熊猎犬
+  27: english_foxhound             # 英国狐狸猎犬
+  28: foxhound                     # 狐狸猎犬（泛指）
+  29: borzoi                       # 波索伊猎犬（俄罗斯猎狼犬）
+  30: whippet                      # 惠比特犬
+  31: elkhound                     # 挪威猎鹿犬
+  32: elkound                      # 挪威猎鹿犬（疑似 elkhound 拼写错误）
+  33: bulterrier                   # 牛头梗
+  34: norfolk_terrier              # 诺福克梗
+  35: bull                         # 斗牛犬（泛指，如英国斗牛犬）
+  36: coated_retriever             # 毛皮猎犬（泛指，如软毛麦色梗）
+  37: golden                       # 金毛寻回犬
+  38: labrador                     # 拉布拉多寻回犬
+  39: clumber                      # 克伦伯猎犬
+  40: kuvasz                       # 库瓦斯犬
+  41: groenendael                  # 格罗宁达尔犬（比利时牧羊犬的一种）
+  42: malinois                     # 马林诺斯犬（比利时牧羊犬的一种）
+  43: border_collie                # 边境牧羊犬
+  44: appenzeller                  # 阿彭策尔牧牛犬
+  45: boxer                        # 拳师犬
+  46: mastiff                      # 獒犬（泛指，如英国獒）
+  47: french_bull                  # 法国斗牛犬
+  48: husky                        # 哈士奇
+  49: basenji                      # 巴辛吉犬
+  50: pug                          # 哈巴狗（巴哥犬）
+  51: pyrenees                     # 比利牛斯山犬
+  52: samoyed                      # 萨摩耶犬
+  53: pomeranian                   # 博美犬
+  54: pembroke                     # 彭布罗克威尔士柯基犬
+  55: pug-dog                      # 巴哥犬
+
+
+# Download script/URL (optional)
+#download: https://ultralytics.com/assets/coco128-seg.zip

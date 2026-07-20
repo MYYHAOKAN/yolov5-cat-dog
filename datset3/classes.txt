@@ -1,0 +1,55 @@
+Abyssinian
+American Shorthair
+Bengal
+British Shorthair
+Burmese
+Devon Rex
+Egyptian Mau
+Maine Coon
+Persian
+Ragdoll
+Russian Blue
+Scottish Fold
+Serval Cats
+Siamese
+Sphynx
+chihuahua
+spaniel
+maltese
+pekinese
+blenheim_spaniel
+papillon
+toy
+rhodesian_ridgeback
+afghan_hound
+basset
+beagle
+black_coonhound
+english_foxhound
+foxhound
+borzoi
+whippet
+elkhound
+elkound
+bulterrier
+norfolk_terrier
+bull
+coated_retriever
+golden
+labrador
+clumber
+kuvasz
+groenendael
+malinois
+border_collie
+appenzeller
+boxer
+mastiff
+french_bull
+husky
+basenji
+pug
+pyrenees
+samoyed
+pomeranian
+pembroke

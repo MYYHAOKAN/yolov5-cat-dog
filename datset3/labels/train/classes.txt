@@ -1,0 +1,4 @@
+maine_coon
+shepherd
+golden_retriever
+shorthaired
